@@ -1,0 +1,24 @@
+``
+# Steps of CI/CD implementation
+
+Tools Used: 
+*  Eclipse IDE for writing code which integrated with GitHub for source code repository.
+*  Maven is used to build the java web project.
+* Jenkins is used to automate CI/CD process
+*  Tomcat server
+
+*Install Git and Maven plugin on Eclipse*
+* To install plugin follow below steps. Eclipse-->Help-->Install New Software. <br />
+*  Download plugin for Maven: http://download.eclipse.org/technology/m2e/releases <br/>
+*  Download plugin for Git:  http://download.eclipse.org/egit/updates  <br/>
+*  Create a repository in GitHub for central source code management 
+*  Create a simple WebApp Maven project in Eclipse
+*  Configure the project with Git repository and perform commit operation.
+
+**Install Jenkins**  
+!https://jenkins.io/doc/book/installing/(Installing Jenkins process)!
+
+**Configure Jenkins**  
+        
+          
+
